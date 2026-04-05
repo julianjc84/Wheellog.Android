@@ -132,7 +132,7 @@ dependencies {
     implementation 'com.github.weliem:blessed-android:2.4.1'
     // samsung and garmin libs
     implementation fileTree(include: ['*.jar'], dir: 'libs')
-    implementation 'com.garmin.connectiq:ciq-companion-app-sdk:2.3.0@aar'
+    implementation 'com.garmin.connectiq:ciq-companion-app-sdk:2.4.0@aar'
     // pebble
     implementation 'com.getpebble:pebblekit:4.0.1'
     // wearOs
